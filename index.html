@@ -13,6 +13,48 @@
   <link rel="stylesheet" href="assets/css/homepage.css">
 </head>
 <body>
+  <header class="le-site-header">
+    <div class="le-header-inner">
+      <a class="le-brand" href="index.html"><span class="le-brand__initials">LE</span> <span>Sportswear</span></a>
+      <button class="le-button le-header-cta le-header-cta--quote le-header-quote" type="button" disabled>Get a Quote</button>
+      <button class="le-header-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#le-main-nav" aria-controls="le-main-nav" aria-expanded="false" aria-label="Toggle main navigation">
+        <span class="le-header-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <nav id="le-main-nav" class="le-main-nav collapse" aria-label="Main navigation">
+        <ul class="le-main-nav__list list-unstyled" role="list">
+          <li class="le-sports-dropdown dropdown">
+            <button class="le-nav-link dropdown-toggle" type="button" data-bs-toggle="dropdown" data-bs-display="static" aria-expanded="false">Sports</button>
+            <ul class="le-sports-dropdown__menu dropdown-menu" role="list">
+              <li><button class="dropdown-item" type="button" disabled>All Sports</button></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><button class="dropdown-item" type="button" disabled>Basketball</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Baseball</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Football</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Soccer</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Volleyball</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Softball</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Cheerleading</button></li>
+              <li><button class="dropdown-item" type="button" disabled>Flag Football</button></li>
+            </ul>
+          </li>
+          <li><button class="le-nav-link" type="button" disabled>How It Works</button></li>
+          <li><button class="le-nav-link" type="button" disabled>About</button></li>
+          <li><button class="le-nav-link" type="button" disabled>Promos</button></li>
+          <li><button class="le-nav-link" type="button" disabled>Contact</button></li>
+        </ul>
+        <div class="le-header-actions le-header-actions--mobile">
+          <button class="le-button le-header-cta le-header-cta--quote" type="button" disabled>Get a Quote</button>
+          <button class="le-button le-button--primary le-header-cta" type="button" disabled>Design Your Uniform</button>
+        </div>
+      </nav>
+
+      <div class="le-header-actions le-header-actions--desktop">
+        <button class="le-button le-header-cta le-header-cta--quote" type="button" disabled>Get a Quote</button>
+        <button class="le-button le-button--primary le-header-cta" type="button" disabled>Design Your Uniform</button>
+      </div>
+    </div>
+  </header>
   <main>
     <section class="le-hero">
       <div class="le-hero__content">
@@ -36,6 +78,7 @@
       </div>
     </section>
   </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous" defer></script>
   <script src="assets/js/main.js" defer></script>
 </body>
 </html>
