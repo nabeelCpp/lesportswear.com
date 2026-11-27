@@ -1,0 +1,108 @@
+:root {
+  --le-color-accent: #d71c24;
+  --le-color-accent-hover: #93091f;
+  --le-color-text: #16130f;
+  --le-color-text-secondary: #3a332b;
+  --le-color-text-muted: #6b6157;
+  --le-color-white: #ffffff;
+  --le-color-light: #f7f6f4;
+  --le-color-dark: #1b1611;
+  --le-color-dark-secondary: #2a2219;
+  --le-color-rating: #e0a526;
+  --le-border-standard: rgba(22, 19, 15, 0.14);
+  --le-border-soft: rgba(22, 19, 15, 0.07);
+  --le-border-dark: rgba(245, 240, 232, 0.16);
+
+  --le-font-body: "Archivo", system-ui, sans-serif;
+  --le-font-display: "Archivo Black", "Arial Black", system-ui, sans-serif;
+  --le-font-serif: "Newsreader", Georgia, serif;
+
+  --le-space-4: 0.25rem;
+  --le-space-8: 0.5rem;
+  --le-space-12: 0.75rem;
+  --le-space-16: 1rem;
+  --le-space-24: 1.5rem;
+  --le-space-32: 2rem;
+  --le-space-48: 3rem;
+  --le-space-64: 4rem;
+  --le-space-96: 6rem;
+  --le-space-128: 8rem;
+
+  --le-radius-small: 3px;
+  --le-radius-medium: 6px;
+  --le-radius-large: 10px;
+  --le-radius-pill: 999px;
+  --le-container-max: 1180px;
+}
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  color: var(--le-color-text);
+  background-color: var(--le-color-white);
+  font: 400 1.0625rem/1.5 var(--le-font-body);
+}
+
+.le-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--le-container-max);
+  margin-inline: auto;
+  padding-inline: var(--le-space-24);
+}
+
+.le-display-heading {
+  font-family: var(--le-font-display);
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+}
+
+.le-eyebrow {
+  font: 700 0.75rem/1.5 var(--le-font-body);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.le-button {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--le-space-8);
+  min-height: 44px;
+  padding: 1.125rem 1.75rem;
+  border: 1px solid transparent;
+  border-radius: var(--le-radius-small);
+  color: var(--le-color-white);
+  font: 700 1rem/1.25 var(--le-font-body);
+  text-align: center;
+}
+
+.le-button:disabled {
+  opacity: 1;
+}
+
+.le-button--primary {
+  background-color: var(--le-color-accent);
+}
+
+.le-button--primary:hover {
+  background-color: var(--le-color-accent-hover);
+}
+
+.le-button--outline {
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: transparent;
+}
+
+.le-button--outline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.le-button:focus-visible {
+  outline: 2px solid var(--le-color-white);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px var(--le-color-dark);
+}

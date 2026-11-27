@@ -1,0 +1,121 @@
+.le-hero {
+  --le-hero-image: url("https://placehold.co/1920x640/302923/FFFFFF?text=Homepage+Hero+1920x640");
+  --le-hero-overlay: linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.87));
+
+  display: flex;
+  align-items: center;
+  color: var(--le-color-white);
+  background-color: var(--le-color-dark);
+  background-image: var(--le-hero-overlay), var(--le-hero-image);
+  background-position: center;
+  background-size: cover;
+}
+
+.le-hero__content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 780px;
+  padding: var(--le-space-32) 1.25rem;
+}
+
+.le-hero__eyebrow {
+  margin: 0 0 var(--le-space-16);
+}
+
+.le-hero__heading {
+  margin: 0 0 var(--le-space-24);
+  font-size: clamp(2.125rem, 9vw, 2.875rem);
+  overflow-wrap: anywhere;
+  text-transform: uppercase;
+}
+
+.le-hero__accent {
+  color: var(--le-color-accent);
+}
+
+.le-hero__line {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.le-hero__description {
+  max-width: 46ch;
+  margin: 0 0 var(--le-space-24);
+  color: var(--le-color-light);
+  font-size: clamp(1.0625rem, 1.6vw, 1.25rem);
+}
+
+.le-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--le-space-12);
+}
+
+.le-hero__actions .le-button {
+  padding-inline: var(--le-space-16);
+}
+
+.le-hero__benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--le-space-8) var(--le-space-24);
+  margin: var(--le-space-24) 0 0;
+  padding: var(--le-space-16) 0 0;
+  border-top: 1px solid var(--le-border-dark);
+  color: var(--le-color-light);
+  font-size: 0.875rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.le-hero__benefits li {
+  display: flex;
+  align-items: center;
+  gap: var(--le-space-8);
+}
+
+.le-hero__benefits li::before {
+  width: 0.65em;
+  height: 0.38em;
+  border: solid currentColor;
+  border-width: 0 0 1px 1px;
+  transform: translateY(-0.12em) rotate(-45deg);
+  content: "";
+}
+
+@media (min-width: 768px) {
+  .le-hero {
+    --le-hero-overlay: linear-gradient(90deg, rgba(0, 0, 0, 0.94), rgba(0, 0, 0, 0.88) 53%, rgba(0, 0, 0, 0.74) 76%, rgba(0, 0, 0, 0.18));
+  }
+
+  .le-hero__content {
+    padding: var(--le-space-48) var(--le-space-32);
+  }
+
+  .le-hero__line {
+    display: block;
+  }
+
+  .le-hero__actions .le-button {
+    padding-inline: 1.75rem;
+  }
+
+  .le-hero__benefits {
+    width: fit-content;
+  }
+}
+
+@media (min-width: 992px) {
+  .le-hero {
+    min-height: 640px;
+  }
+
+  .le-hero__content {
+    max-width: 832px;
+    padding: 4.5rem 3.5rem;
+  }
+
+  .le-hero__heading {
+    font-size: clamp(2.875rem, 6vw, 4.75rem);
+  }
+}
